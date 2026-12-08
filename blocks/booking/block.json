@@ -1,0 +1,42 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "skeduvo/booking",
+	"title": "Skeduvo Booking",
+	"category": "widgets",
+	"icon": "calendar-alt",
+	"description": "Embed the booking page of your Skeduvo workspace.",
+	"keywords": [ "booking", "appointment", "reservation", "skeduvo" ],
+	"textdomain": "skeduvo-booking",
+	"supports": {
+		"html": false,
+		"multiple": true
+	},
+	"attributes": {
+		"slug": {
+			"type": "string",
+			"default": ""
+		},
+		"theme": {
+			"type": "string",
+			"default": ""
+		},
+		"color": {
+			"type": "string",
+			"default": ""
+		},
+		"lang": {
+			"type": "string",
+			"default": ""
+		},
+		"height": {
+			"type": "string",
+			"default": ""
+		},
+		"hideHeader": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"editorScript": "file:./index.js"
+}
